@@ -1,0 +1,5 @@
+Timestamp,Event,Folder,Filename,Extension
+2026-08-03 20:53:55,Renamed,Documents,note.txt,.txt
+2026-08-03 20:53:55,Modified,tests,Documents,
+2026-08-03 20:54:15,Renamed,Documents,notes.txt,.txt
+2026-08-03 20:54:15,Modified,tests,Documents,
