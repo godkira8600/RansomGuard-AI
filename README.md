@@ -205,7 +205,7 @@ RansomGuard-AI/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/RansomGuard-AI.git
+git clone https://github.com/godkira8600/RansomGuard-AI.git
 cd RansomGuard-AI
 
 # (Optional) Create a virtual environment
